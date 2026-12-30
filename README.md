@@ -1,1 +1,1 @@
-This is a fully TESTING only. repo
+This is a fully TEST only. repo
